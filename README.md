@@ -1,7 +1,7 @@
-# Customer-Churn-Analysis
+# •Customer-Churn-Analysis
 Customer Churn Analysis using Python (Pandas), SQL and Power BI. I cleaned and explored customer data, studied churn by contract, tenure and charges, built a dashboard to show key trends and suggested ways to improve customer retention.
 The project is designed as an end-to-end pipeline — from raw CSV data to a cleaned SQL database, exploratory analysis in Python, and finally an interactive Power BI dashboard for storytelling.
-# Project Goals
+#• Project Goals
 Import and clean customer churn data using PostgreSQL.
 Perform Exploratory Data Analysis (EDA) in Python to uncover churn drivers.
 Build an interactive Power BI dashboard to visualize churn KPIs and trends.
@@ -35,9 +35,7 @@ Customers paying the highest monthly charges churned the most.
 Customers without Online Security, Online Backup, Device Protection, or Customer Support had churn rates of ~29–32%.
 # 3. Dashboard Building (Power BI)
 Connected Power BI directly to the PostgreSQL database (churn_final table) and built an interactive churn dashboard (Churn Dashboard.pbix).
-
 Dashboard features:
-
 KPI Cards: Total Customers, Churn Rate, Retained Customers.
 Bar/Column Charts: Churn by contract type, payment method, internet type.
 Map: Customers by state.
@@ -46,4 +44,42 @@ Stacked Bars: Service features (Online Security, Backup, Support) vs churn.
 # 4. Documentation
 Prepared this README as a structured project report.
 Contains workflow, tech stack, key insights, and recommendations.
+
+# •Tech Stack
+SQL (PostgreSQL) → Database creation, data cleaning, initial exploration.
+Python (Pandas, Matplotlib, Seaborn) → EDA & churn driver analysis.
+Power BI → Interactive dashboard and business storytelling.
+
+# •Key Insights
+Contract Type: Month-to-Month contracts have the highest churn, while long-term contracts reduce churn significantly.
+Payment Method: Bank Withdrawal customers churn more; Credit Card users are more loyal.
+Monthly Charges: Higher charges correlate with higher churn.
+Services: Lack of Online Security, Backup, Device Protection, or Support strongly contributes to churn (~29–32%).
+Tenure: New customers (low tenure) are more likely to churn compared to long-tenure customers.
+
+# •Business Recommendations
+Offer discounts and incentives to encourage Month-to-Month customers to switch to longer contracts.
+Promote credit card / auto-pay options to reduce churn.
+Provide bundled service offers (Online Security, Backup, Device Protection) to improve retention.
+Focus on early customer experience to reduce churn in the first few months.
+
+# •How to Run This Project
+Clone the repo:
+git clone https://github.com/your-username/Customer-Churn-Analysis-SQL-Python-PowerBI.git
+Load the SQL scripts (SQL Queries.sql) into PostgreSQL to create and clean the database.
+
+Run the Python notebook (EDA.ipynb) for churn EDA.
+
+Open the Power BI file (Churn Dashboard.pbix) and connect it to your SQL database.
+
+# •Dashboard Preview
+<img width="1280" height="713" alt="Dashboard Img" src="https://github.com/user-attachments/assets/d53c09e0-8279-4cc4-9ac8-82096e65d76e" />
+
+# 📌Author
+Yeddula Madhavi — Aspiring Data Analyst
+
+
+
+
+
 
