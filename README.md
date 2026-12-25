@@ -1,8 +1,8 @@
-# •Customer-Churn-Analysis
-Customer Churn Analysis using Python (Pandas), SQL and Power BI. I cleaned and explored customer data, studied churn by contract, tenure and charges, built a dashboard to show key trends and suggested ways to improve customer retention.
+# 🔹Customer-Churn-Analysis
+Customer churn is one of the biggest challenges for subscription-based businesses. This project analyzes customer churn patterns using SQL, Python, and Power BI to identify the key reasons why customers leave and provide actionable insights to reduce churn.
 
 The project is designed as an end-to-end pipeline — from raw CSV data to a cleaned SQL database, exploratory analysis in Python, and finally an interactive Power BI dashboard for storytelling.
-# •Project Goals
+# 🔹Project Goals
 Import and clean customer churn data using PostgreSQL.
 
 Perform Exploratory Data Analysis (EDA) in Python to uncover churn drivers.
@@ -59,14 +59,14 @@ Prepared this README as a structured project report.
 
 Contains workflow, tech stack, key insights, and recommendations.
 
-# •Tech Stack
+# 🔹Tech Stack
 SQL (PostgreSQL) → Database creation, data cleaning, initial exploration.
 
 Python (Pandas, Matplotlib, Seaborn) → EDA & churn driver analysis.
 
 Power BI → Interactive dashboard and business storytelling.
 
-# •Key Insights
+# 🔹Key Insights
 Contract Type: Month-to-Month contracts have the highest churn, while long-term contracts reduce churn significantly.
 
 Payment Method: Bank Withdrawal customers churn more; Credit Card users are more loyal.
@@ -77,7 +77,7 @@ Services: Lack of Online Security, Backup, Device Protection, or Support strongl
 
 Tenure: New customers (low tenure) are more likely to churn compared to long-tenure customers.
 
-# •Business Recommendations
+# 🔹Business Recommendations
 Offer discounts and incentives to encourage Month-to-Month customers to switch to longer contracts.
 
 Promote credit card / auto-pay options to reduce churn.
@@ -86,7 +86,7 @@ Provide bundled service offers (Online Security, Backup, Device Protection) to i
 
 Focus on early customer experience to reduce churn in the first few months.
 
-# •How to Run This Project
+# 🔹How to Run This Project
 Clone the repo:
 
 git clone https://github.com/your-username/Customer-Churn-Analysis-SQL-Python-PowerBI.git
@@ -97,7 +97,7 @@ Run the Python notebook (EDA.ipynb) for churn EDA.
 
 Open the Power BI file (Churn Dashboard.pbix) and connect it to your SQL database.
 
-# •Dashboard Preview
+# 🔹Dashboard Preview
 <img width="1280" height="713" alt="Dashboard Img" src="https://github.com/user-attachments/assets/d53c09e0-8279-4cc4-9ac8-82096e65d76e" />
 
 # 📌Author
