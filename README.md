@@ -1,7 +1,7 @@
 # •Customer-Churn-Analysis
 Customer Churn Analysis using Python (Pandas), SQL and Power BI. I cleaned and explored customer data, studied churn by contract, tenure and charges, built a dashboard to show key trends and suggested ways to improve customer retention.
 The project is designed as an end-to-end pipeline — from raw CSV data to a cleaned SQL database, exploratory analysis in Python, and finally an interactive Power BI dashboard for storytelling.
-#• Project Goals
+# •Project Goals
 Import and clean customer churn data using PostgreSQL.
 Perform Exploratory Data Analysis (EDA) in Python to uncover churn drivers.
 Build an interactive Power BI dashboard to visualize churn KPIs and trends.
