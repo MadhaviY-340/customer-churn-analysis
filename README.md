@@ -65,7 +65,9 @@ Focus on early customer experience to reduce churn in the first few months.
 
 # •How to Run This Project
 Clone the repo:
+
 git clone https://github.com/your-username/Customer-Churn-Analysis-SQL-Python-PowerBI.git
+
 Load the SQL scripts (SQL Queries.sql) into PostgreSQL to create and clean the database.
 
 Run the Python notebook (EDA.ipynb) for churn EDA.
