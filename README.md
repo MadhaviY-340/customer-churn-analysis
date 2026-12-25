@@ -112,4 +112,4 @@ Dashboard features:
 
 ## 📌 Author
 
-Zaid Khan — *Aspiring Data Analyst*
+Yeddula Madhavi — *Aspiring Data Analyst*
