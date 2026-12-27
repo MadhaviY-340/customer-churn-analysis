@@ -96,7 +96,7 @@ Dashboard features:
 1. Clone the repo:
 
    ```bash
-   git clone https://github.com/your-username/Customer-Churn-Analysis-SQL-Python-PowerBI.git
+   git clone https:/MadhaviY-340/github.com//Customer-Churn-Analysis-SQL-Python-PowerBI.git
    ```
 2. Load the SQL scripts (`SQL Queries.sql`) into PostgreSQL to create and clean the database.
 3. Run the Python notebook (`EDA.ipynb`) for churn EDA.
